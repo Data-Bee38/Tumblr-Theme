@@ -1,4 +1,5 @@
-![The Journal Theme v1.0](screenshot.jpg)
+![The Journal Theme v1.0](screenshot1.jpg)
+![The Journal Theme v1.0](screenshot2.jpg)
 
 # Journal — Tumblr Theme
 
