@@ -1,5 +1,7 @@
 # Journal — Tumblr Theme
 
+![The Journal Theme v1.0](screenshot.jpg)
+
 A responsive editorial-style Tumblr theme designed for blogs, journals, and online publications. Journal uses a navy, cream, and gold visual palette, with configurable typography, a customizable hero section, article previews, pagination, a sidebar, and a styled Ask page layout.
 
 ## Features
