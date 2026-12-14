@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{Title}</title>
+<link rel="shortcut icon" href="{Favicon}">
+<link rel="alternate" type="application/rss+xml" href="{RSS}">
+<meta name="description" content="{MetaDescription}">
+<meta name="color:Background" content="#f6f5f1">
+<meta name="color:Ink" content="#172b3a">
+<meta name="color:Accent" content="#b58a4a">
+<meta name="color:Card" content="#ffffff">
+<meta name="font:Body" content="Georgia">
+<meta name="if:Show sidebar" content="1">
+<meta name="if:Show search" content="1">
+<meta name="if:Show social links" content="1">
+
+<!-- HERO SECTION SETTINGS -->
+
+<meta name="if:Show hero" content="1" />
+<meta name="text:Hero eyebrow" content="THE JOURNAL" />
+<meta name="text:Hero heading"
+content="Ideas, insight, and information worth your time." />
+<meta name="text:Hero description"
+content="A considered space for useful perspectives, practical knowledge, and stories that help make complicated topics easier to understand." />
+<meta name="text:Hero button"
+content="Browse articles" />
+<meta name="text:Hero button URL"
+content="/archive" />
+<!-- HERO BACKGROUND SETTINGS -->
+
+<meta name="color:Hero Background" content="#172b3a" />
+<meta name="if:Use hero background image" content="0" />
+<meta name="image:Hero Background Image" content="" />
+
+
+<style>
+:root{--bg:{color:Background};--ink:{color:Ink};--gold:{color:Accent};--card:{color:Card};--muted:#737b80;--line:#e6e2da;--body:{font:Body}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body),Georgia,serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--gold)}img{max-width:100%;height:auto}
+.topbar{background:var(--ink);color:#fff;font:11px/1.4 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.topbar-inner{max-width:1160px;margin:auto;padding:11px 24px;display:flex;justify-content:space-between;gap:16px}
+.topbar a{color:#fff}.masthead{max-width:1160px;margin:auto;padding:25px 24px 21px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font:700 25px/1.1 Georgia,serif;letter-spacing:.03em}.brand small{display:block;color:var(--gold);font:10px/1.6 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-top:7px}
+.nav{display:flex;gap:25px;flex-wrap:wrap;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.hero {
+    background-color: {color:Hero Background};
+    background-image: none;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+/* Optional uploaded background image */
+{block:IfUseHeroBackgroundImage}
+.hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(14,34,48,.85),
+            rgba(14,34,48,.45)
+        ),
+        url('{image:Hero Background Image}');
+}
+{/block:IfUseHeroBackgroundImage}
+.hero-inner{max-width:1160px;margin:auto;padding:66px 24px 70px}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#d7b77e}
+.hero h1{font:42px/1.15 Georgia,serif;max-width:650px;margin:13px 0 12px;font-weight:400}
+.hero p{max-width:560px;color:#e5e7e7;margin:0 0 23px}
+.button{display:inline-block;background:var(--gold);color:#fff;padding:11px 19px;border-radius:2px;font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.button:hover{background:#946d35;color:#fff}
+.layout{max-width:1160px;margin:48px auto 70px;padding:0 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:54px}
+.section-title{font:29px Georgia,serif;font-weight:400;margin:0 0 8px}.section-rule{width:54px;height:2px;background:var(--gold);margin:0 0 26px}
+.post{padding:0 0 27px;margin:0 0 27px;border-bottom:1px solid var(--line)}
+.post-meta{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.post h2{font:25px/1.25 Georgia,serif;font-weight:400;margin:0 0 10px}.post-excerpt{color:#626a6e;font-size:15px}
+.post-image{width:100%;max-height:340px;object-fit:cover;margin:0 0 15px}
+.read-more{display:inline-block;margin-top:10px;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.sidebar-card{background:var(--ink);color:white;padding:25px 23px;margin-bottom:20px}
+.sidebar-card h3{font:22px Georgia,serif;font-weight:400;margin:0 0 8px}.sidebar-card p{font-size:13px;color:#d6dcdf}
+.sidebar-card .button{margin-top:8px}.sidebox{background:var(--card);padding:22px;margin-bottom:18px;border:1px solid var(--line)}
+.sidebox h3{font:17px Georgia,serif;margin:0 0 14px}.sidebox ul{padding:0;margin:0;list-style:none}.sidebox li{padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.search{display:flex}.search input{min-width:0;width:100%;padding:10px;border:1px solid #d8d5ce;font:12px Arial}.search button{border:0;background:var(--gold);color:white;padding:0 13px}
+.pagination{display:flex;gap:8px;margin-top:28px;font:11px Arial,sans-serif}.pagination a,.pagination span{padding:8px 11px;border:1px solid var(--line)}
+.footer{background:var(--ink);color:white;padding:38px 24px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:25px;align-items:center}.footer p{color:#c7ced1;font:12px Arial,sans-serif}
+.post-body{font-size:16px}.post-body blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:4px 0 4px 20px;color:#59636a}
+.post-body iframe{max-width:100%}.post-body figure{margin:0 0 18px}.post-body img{height:auto}
+.note-count{font:10px Arial,sans-serif;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+
+.read-more {
+    display: inline-block;
+    margin-top: 18px;
+    color: #b38b4c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid #b38b4c;
+    padding-bottom: 5px;
+}
+
+.read-more:hover {
+    color: #142d65;
+    border-color: #142d65;
+}
+
+
+@media(max-width:800px){.masthead{align-items:flex-start;flex-direction:column}.nav{gap:14px}.hero-inner{padding:48px 22px}.hero h1{font-size:34px}.layout{grid-template-columns:1fr;gap:28px;margin-top:35px}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sidebar-card,.sidebox{margin:0}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.topbar-inner{padding:9px 16px}.topbar-inner span:last-child{display:none}.masthead{padding:20px 17px}.brand{font-size:22px}.nav{font-size:10px}.hero h1{font-size:30px}.hero-inner{padding:42px 18px}.layout{padding:0 18px}.sidebar{display:block}.sidebar-card,.sidebox{margin-bottom:14px}.post h2{font-size:22px}.footer{padding:30px 18px}}
+/* =================================
+   ASK PAGE
+================================= */
+
+/* Detect Tumblr Ask page */
+.layout:has(iframe#ask_form) {
+    max-width: 860px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-top: 45px;
+}
+
+/* Hide sidebar on Ask page */
+.layout:has(iframe#ask_form) .sidebar {
+    display: none;
+}
+
+/* Intro section */
+.layout:has(iframe#ask_form) .ask-intro {
+    margin-bottom: 28px;
+}
+
+.layout:has(iframe#ask_form) .ask-intro p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Ask form card */
+.layout:has(iframe#ask_form) .post {
+    background: var(--card);
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+
+/* Remove duplicate heading */
+.layout:has(iframe#ask_form) .post h2 {
+    display: none;
+}
+
+/* Remove empty post metadata */
+.layout:has(iframe#ask_form) .post > .post-meta:first-child {
+    display: none;
+}
+
+/* Tumblr Ask iframe */
+.layout:has(iframe#ask_form) iframe#ask_form {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    border: 0;
+    border-radius: 3px;
+    background: transparent;
+    margin: 0;
+}
+
+/* Mobile */
+@media(max-width:520px) {
+    .layout:has(iframe#ask_form) {
+        padding: 0 18px;
+        margin-top: 30px;
+    }
+
+    .layout:has(iframe#ask_form) .post {
+        padding: 16px;
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner"><span>Thoughtful perspectives. Clear answers.</span><span><a href="{BlogURL}archive">Explore the archive</a></span></div></div>
+<header class="masthead">
+  <a class="brand" href="{BlogURL}">{Title}<small>{Description}</small></a>
+  <nav class="nav"><a href="{BlogURL}">Home</a><a href="{BlogURL}archive">Archive</a><a href="{BlogURL}ask">Contact</a></nav>
+</header>
+
+
+
+{block:IfShowHero}
+<section class="hero">
+
+    <div class="hero-inner">
+        <div class="eyebrow">{text:Hero eyebrow}</div>
+        <h1>{text:Hero heading}</h1>
+        <p>{text:Hero description}</p>
+        <a class="button" href="{text:Hero button URL}">{text:Hero button}</a>
+    </div>
+</section>
+{/block:IfShowHero}
+
+
+
+
+
+<main class="layout">
+  <section>
+    {block:AskPage}
+    <div class="ask-intro">
+        <h1 class="section-title">{AskLabel}</h1>
+        <div class="section-rule"></div>
+        <p>
+            Have a question, suggestion, or something you'd
+            like to discuss? Send us a message below.
+        </p>
+    </div>
+    {/block:AskPage}
+    {block:TagPage}<div class="eyebrow">Browsing tag</div><h1 class="section-title">#{Tag}</h1>{/block:TagPage}
+    {block:SearchPage}<div class="eyebrow">Search results</div><h1 class="section-title">{SearchQuery}</h1>{/block:SearchPage}
+    {block:DayPage}<div class="eyebrow">Daily archive</div><h1 class="section-title">{Month} {DayOfMonth}, {Year}</h1>{/block:DayPage}
+    {block:IndexPage}<h1 class="section-title">Latest articles</h1><div class="section-rule"></div>{/block:IndexPage}
+    {block:Posts}
+    <article class="post">
+      <div class="post-meta">{block:Date}{Month} {DayOfMonth}, {Year}{/block:Date} &nbsp;·&nbsp; {block:NoteCount}<span class="note-count">{NoteCountWithLabel}</span>{/block:NoteCount}</div>
+      {block:Text}
+        {block:Title}<h2><a href="{Permalink}">{Title}</a></h2>{/block:Title}
+        <div class="post-body">{Body}</div>
+        {block:More}
+          <a class="read-more" href="{Permalink}">Read article →</a>
+        {/block:More}
+      {/block:Text}
+      {block:Photo}{LinkOpenTag}<img class="post-image" src="{PhotoURL-HighRes}" alt="{PhotoAlt}">{LinkCloseTag}{block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}{/block:Photo}
+      {block:Photoset}{Photoset-700}{block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}{/block:Photoset}
+      {block:Quote}<h2>“{Quote}”</h2>{block:Source}<div class="post-meta">{Source}</div>{/block:Source}{/block:Quote}
+      {block:Link}<h2><a href="{URL}" {Target}>{Name} ↗</a></h2>{block:Description}<div class="post-body">{Description}</div>{/block:Description}{/block:Link}
+      {block:Chat}{block:Title}<h2>{Title}</h2>{/block:Title}{block:Lines}<p><strong>{Speaker}:</strong> {Line}</p>{/block:Lines}{/block:Chat}
+      {block:Answer}<h2>{Question}</h2><div class="post-body">{Answer}</div>{/block:Answer}
+      {block:Audio}{AudioEmbed}{block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}{/block:Audio}
+      {block:Video}{Video-700}{block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}{/block:Video}
+      {block:HasTags}
+      <div class="post-meta" style="margin-top:13px">
+        {block:Tags}<a href="{TagURL}">#{Tag}</a> &nbsp;{/block:Tags}
+      </div>
+      {/block:HasTags}
+    </article>
+    {/block:Posts}
+    {block:Pagination}<nav class="pagination">{block:PreviousPage}<a href="{PreviousPage}">← Newer</a>{/block:PreviousPage}{block:JumpPagination length="5"}{block:CurrentPage}<span>{PageNumber}</span>{/block:CurrentPage}{block:JumpPage}<a href="{URL}">{PageNumber}</a>{/block:JumpPage}{/block:JumpPagination}{block:NextPage}<a href="{NextPage}">Older →</a>{/block:NextPage}</nav>{/block:Pagination}
+  </section>
+  {block:IfShowSidebar}<aside class="sidebar">
+    <div class="sidebar-card"><div class="eyebrow">Stay informed</div><h3>Get the latest perspective.</h3><p>Follow along for new articles, useful resources, and ideas to explore.</p><a class="button" href="https://www.tumblr.com/follow/{Name}">Follow this blog</a></div>
+    {block:IfShowSearch}<div class="sidebox"><h3>Search the journal</h3><form class="search" action="/search" method="get"><input type="text" name="q" placeholder="Search articles…" value="{SearchQuery}"><button type="submit">Go</button></form></div>{/block:IfShowSearch}
+    
+    <!--<div class="sidebox"><h3>Explore topics</h3><ul><li><a href="{BlogURL}tagged/insights">Insights</a></li><li><a href="{BlogURL}tagged/resources">Resources</a></li><li><a href="{BlogURL}tagged/commentary">Commentary</a></li><li><a href="{BlogURL}archive">All articles &amp; archives</a></li></ul></div>
+    <div class="sidebox"><h3>About this blog</h3><p style="font-size:13px;color:var(--muted);margin:0">A clean, focused home for long-form posts, photography, links, and thoughtful conversation.</p></div>-->
+  </aside>{/block:IfShowSidebar}
+</main>
+<footer class="footer"><div class="footer-inner"><div><a class="brand" href="{BlogURL}" style="color:white">{Title}<small>Insights &amp; perspective</small></a></div><p>© {CopyrightYears} {Title}. Powered by Tumblr.</p></div></footer>
+</body>
+</html>
