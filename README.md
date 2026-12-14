@@ -1,5 +1,5 @@
 ![The Journal Theme v1.0](screenshot1.jpg)
-![The Journal Theme v1.0](screenshot2.jpg)
+
 
 # Journal — Tumblr Theme
 
@@ -44,6 +44,8 @@ Journal already includes its own responsive CSS for phones and tablets. You shou
 This setting is separate from the CSS media queries in the theme. Keep the `@media` rules in the Journal HTML; they are what make the custom design adapt to smaller screens. The Tumblr mobile app may still display Tumblr's app interface rather than your custom theme.
 
 ## Theme customizer settings
+
+![The Journal Theme v1.0](screenshot2.jpg)
 
 The following settings are declared in the theme's `<head>` section and appear in Tumblr's theme customizer.
 
